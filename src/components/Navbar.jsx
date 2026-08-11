@@ -25,6 +25,9 @@ export default function Navbar() {
     } else {
       document.body.style.overflow = '';
     }
+    return () => {
+      document.body.style.overflow = '';
+    };
   }, [mobileMenuOpen]);
 
   const navLinks = [
@@ -126,7 +129,7 @@ export default function Navbar() {
 
       {/* Mobile Full-Screen Overlay Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden fixed inset-0 top-[52px] bg-brand-bg text-brand-black z-50 flex flex-col justify-between p-6 sm:p-8 animate-fadeIn border-t border-brand-border h-[calc(100vh-52px)] overflow-y-auto">
+        <div className="md:hidden fixed inset-0 top-[52px] bg-brand-bg text-brand-black z-50 flex flex-col justify-between p-6 sm:p-8 animate-fadeIn border-t border-brand-border h-[calc(100dvh-52px)] overflow-y-auto -webkit-overflow-scrolling-touch">
           
           <nav className="flex flex-col space-y-5 pt-2">
             {navLinks.map((link) => (

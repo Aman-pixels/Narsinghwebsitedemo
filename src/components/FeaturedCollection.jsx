@@ -40,7 +40,7 @@ export default function FeaturedCollection() {
               <button
                 key={cat}
                 onClick={() => setActiveCategory(cat)}
-                className={`text-xs sm:text-sm uppercase tracking-widest px-4 py-2 font-medium transition-all whitespace-nowrap min-h-[40px] rounded-none ${
+                className={`text-xs sm:text-sm uppercase tracking-widest px-4 py-2 font-medium transition-all whitespace-nowrap min-h-[44px] flex items-center justify-center rounded-none ${
                   activeCategory === cat
                     ? 'bg-brand-black text-white font-semibold shadow-xs'
                     : 'bg-transparent text-brand-mutedGray hover:text-brand-black hover:bg-brand-cream/60'
@@ -76,7 +76,7 @@ export default function FeaturedCollection() {
                   {product.category}
                 </span>
 
-                <h3 className="text-xs sm:text-sm lg:text-base font-medium text-brand-black line-clamp-1 leading-snug">
+                <h3 className="text-xs sm:text-sm lg:text-base font-medium text-brand-black line-clamp-2 leading-snug break-words">
                   {product.name}
                 </h3>
 
@@ -87,7 +87,7 @@ export default function FeaturedCollection() {
 
                   <button
                     onClick={(e) => handleWhatsAppClick(product, e)}
-                    className="text-[10px] sm:text-xs uppercase tracking-wider font-semibold text-brand-black hover:opacity-60 active:opacity-40 min-h-[32px] flex items-center"
+                    className="text-[10px] sm:text-xs uppercase tracking-wider font-semibold text-brand-black hover:opacity-60 active:opacity-40 min-h-[40px] px-1 flex items-center justify-end"
                   >
                     Enquire →
                   </button>

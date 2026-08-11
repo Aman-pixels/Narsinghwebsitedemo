@@ -27,7 +27,7 @@ export default function WhatsAppFloatingButton() {
   return (
     <button
       onClick={handleWhatsApp}
-      className="fixed bottom-5 right-4 z-40 bg-brand-black text-white hover:bg-neutral-800 active:bg-neutral-900 min-w-[48px] min-h-[48px] px-4 py-3 shadow-xl transition-all duration-300 flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-widest rounded-full sm:rounded-none"
+      className="fixed bottom-[calc(1.25rem+env(safe-area-inset-bottom))] right-4 z-40 bg-brand-black text-white hover:bg-neutral-800 active:bg-neutral-900 min-w-[48px] min-h-[48px] px-4 py-3 shadow-xl transition-all duration-300 flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-widest rounded-full sm:rounded-none active:scale-95"
       aria-label="Direct WhatsApp contact"
     >
       <MessageCircle className="w-5 h-5 fill-white/10" />

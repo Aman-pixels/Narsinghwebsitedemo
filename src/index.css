@@ -51,3 +51,8 @@
 .editorial-border {
   border-color: #E5E3DF;
 }
+
+.-webkit-overflow-scrolling-touch {
+  -webkit-overflow-scrolling: touch;
+}
+

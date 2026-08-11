@@ -22,20 +22,12 @@ export default function Hero() {
       
       {/* Responsive Fashion Photography */}
       <div className="absolute inset-0 z-0">
-        <picture>
-          {/* Mobile Portrait Crop */}
-          <source 
-            media="(max-width: 639px)" 
-            srcSet="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=800&auto=format&fit=crop" 
-          />
-          {/* Desktop Landscape Crop */}
-          <img
-            src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1800&auto=format&fit=crop"
-            alt="Narsingh Wholesaler Fashion"
-            className="w-full h-full object-cover object-top sm:object-center filter brightness-[0.75]"
-            loading="eager"
-          />
-        </picture>
+        <img
+          src="/narsingh backpage.png"
+          alt="Narsingh Wholesaler Fashion"
+          className="w-full h-full object-cover object-center filter brightness-[0.85]"
+          loading="eager"
+        />
         
         {/* Subtle Dark Vignette for Text Contrast */}
         <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/20"></div>

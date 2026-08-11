@@ -1,10 +1,8 @@
-import React, { useState, useEffect } from 'react';
-import { X, ArrowRight, Loader2 } from 'lucide-react';
+import React, { useEffect } from 'react';
+import { X, ArrowRight } from 'lucide-react';
 import { handleWhatsAppEnquiry } from '../utils/whatsappEnquiry';
 
 export default function ProductModal({ product, onClose }) {
-  const [loading, setLoading] = useState(false);
-
   // Lock background scroll when modal opens, restore on close/unmount
   useEffect(() => {
     if (!product) return;
@@ -27,13 +25,8 @@ export default function ProductModal({ product, onClose }) {
 
   if (!product) return null;
 
-  const onEnquire = async () => {
-    setLoading(true);
-    try {
-      await handleWhatsAppEnquiry(product);
-    } finally {
-      setLoading(false);
-    }
+  const onEnquire = () => {
+    handleWhatsAppEnquiry(product);
   };
 
   return (
@@ -104,20 +97,10 @@ export default function ProductModal({ product, onClose }) {
             <div className="pt-4 sm:pt-6">
               <button
                 onClick={onEnquire}
-                disabled={loading}
-                className="w-full min-h-[48px] flex items-center justify-center gap-2 bg-brand-black text-white text-xs uppercase tracking-widest font-semibold py-3.5 px-6 hover:bg-neutral-800 active:bg-neutral-900 transition-colors disabled:opacity-70 shadow-sm"
+                className="w-full min-h-[48px] flex items-center justify-center gap-2 bg-brand-black text-white text-xs uppercase tracking-widest font-semibold py-3.5 px-6 hover:bg-neutral-800 active:bg-neutral-900 active:scale-[0.99] transition-all shadow-sm"
               >
-                {loading ? (
-                  <>
-                    <Loader2 className="w-4 h-4 animate-spin" />
-                    <span>Preparing Enquiry...</span>
-                  </>
-                ) : (
-                  <>
-                    <span>Enquire on WhatsApp</span>
-                    <ArrowRight className="w-4 h-4" />
-                  </>
-                )}
+                <span>Enquire on WhatsApp</span>
+                <ArrowRight className="w-4 h-4" />
               </button>
             </div>
 
